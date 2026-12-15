@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #202324;
+  --secondary: #50585a;
+  --link: #006961;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161819;
+    --ink: #f4f5f5;
+    --secondary: #bdc5c6;
+    --link: #83dbce;
+  }
+}
+
+body {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 10vh, 7rem) 6vw 3rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.8 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.25rem, 7vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+section {
+  margin-top: 2.75rem;
+}
+
+h2 {
+  margin-bottom: 0.6rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+p[lang="en"], h2 span {
+  color: var(--secondary);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+p[lang="en"] {
+  margin-top: 0.45rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+footer {
+  margin-top: 4rem;
+  color: var(--secondary);
+  font-size: 0.875rem;
+}
